@@ -1,0 +1,875 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lessons for Living From a Deathbed Prophecy — Part 2 (Structured Study)</title>
+<style>
+  :root{
+    --bg: #ffffff;
+    --fg: #111827;
+    --muted: #6b7280;
+    --accent: #0f766e;
+    --accent-2: #14b8a6;
+    --card: #f8fafc;
+    --border: #e5e7eb;
+    --shadow: 0 10px 25px rgba(0,0,0,.07);
+  }
+  html, body{height:100%}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--fg);
+    font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+  }
+  .app{
+    display:grid;
+    grid-template-columns: 330px 1fr;
+    min-height:100vh;
+  }
+  /* Sidebar */
+  .sidebar{
+    position:sticky; top:0;
+    align-self:start;
+    height:100vh;
+    border-right:1px solid var(--border);
+    background:#fafafa;
+    overflow:auto;
+  }
+  .sidebar header{
+    padding:16px 16px 8px 16px;
+    border-bottom:1px solid var(--border);
+    background:linear-gradient(180deg,#ffffff, #f6f7fb);
+  }
+  .sidebar h1{
+    margin:0;
+    font-size:18px;
+    line-height:1.2;
+  }
+  .sidebar .subtitle{
+    margin-top:6px;
+    font-size:13px;
+    color:var(--muted);
+  }
+  .nav{
+    list-style:none;
+    margin:0; padding:8px;
+  }
+  .nav li{
+    margin:6px 0;
+  }
+  .nav a{
+    display:block;
+    text-decoration:none;
+    color:var(--fg);
+    background:#fff;
+    border:1px solid var(--border);
+    border-radius:12px;
+    padding:10px 12px;
+    font-size:14px;
+    line-height:1.2;
+    box-shadow: var(--shadow);
+    transition: all .15s ease;
+  }
+  .nav a small{color:var(--muted); display:block; margin-top:4px;}
+  .nav a.active{
+    border-color: var(--accent-2);
+    box-shadow:0 0 0 3px rgba(20,184,166,.15), var(--shadow);
+  }
+  .nav a:hover{transform: translateY(-1px)}
+  /* Main content */
+  .main{
+    padding:28px clamp(16px, 3vw, 40px);
+  }
+  .article-title{
+    font-size:28px; font-weight:800; margin:0 0 6px 0;
+  }
+  .article-meta{ color:var(--muted); font-size:14px; margin-bottom:20px;}
+  .card{
+    background:var(--card);
+    border:1px solid var(--border);
+    border-radius:16px;
+    padding:18px;
+    margin:0 0 18px 0;
+    box-shadow: var(--shadow);
+  }
+  .para{
+    display:none;
+  }
+  .para.active{ display:block;}
+  .para h2{ margin:0 0 10px 0; font-size:22px;}
+  .q{ font-weight:700; }
+  .answer{ margin:10px 0; }
+  .section-title{
+    font-size:14px; font-weight:800; letter-spacing:.03em;
+    text-transform:uppercase; color:#0b766e; margin:18px 0 8px 0;
+  }
+  details{
+    background:#fff;
+    border:1px solid var(--border);
+    border-radius:12px;
+    padding:12px 14px;
+    margin:8px 0;
+  }
+  details summary{
+    cursor:pointer;
+    font-weight:600;
+  }
+  blockquote{
+    margin:10px 0 0 0; padding:8px 12px;
+    background:#fdfdfd; border-left:4px solid var(--accent-2);
+  }
+  .lessons ul{ margin:8px 0 0 18px}
+  .cta{ background:#ecfeff; border-color:#cffafe }
+  .cta p{ margin:0 }
+  .badge{
+    display:inline-flex; align-items:center; gap:8px;
+    font-size:12px; color:#0b766e; background:#ecfeff; border:1px solid #a7f3d0;
+    padding:6px 10px; border-radius:999px;
+  }
+  .muted{ color:var(--muted) }
+  .footer{
+    margin-top:36px; color:var(--muted); font-size:13px;
+  }
+  code{ background:#eef2ff; padding:2px 6px; border-radius:6px}
+  @media (max-width: 980px){
+    .app{ grid-template-columns: 1fr; }
+    .sidebar{
+      position:relative; height:auto;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <header>
+      <h1>Watchtower Study Breakdown</h1>
+      <div class="subtitle">Lessons for Living From a Deathbed Prophecy — Part 2 (June 2025)</div>
+    </header>
+    <ul class="nav" id="nav">
+      <li><a href="#p1" data-target="p1" class="active">1–2 — What part of Jacob’s deathbed prophecy will we discuss? • Zebulun’s blessing & fulfillment</a></li>
+      <li><a href="#p3" data-target="p3">3 — What can help us to be content?</a></li>
+      <li><a href="#p4" data-target="p4">4 — Describe Issachar’s blessing and how it was fulfilled.</a></li>
+      <li><a href="#p5" data-target="p5">5 — Why should we strive to be hard workers?</a></li>
+      <li><a href="#p6" data-target="p6">6 — What assignment did the tribe of Dan receive?</a></li>
+      <li><a href="#p7" data-target="p7">7 — What is true of any theocratic assignment we care for?</a></li>
+      <li><a href="#p8" data-target="p8">8 — What made Gad vulnerable to attack in the Promised Land?</a></li>
+      <li><a href="#p9" data-target="p9">9 — How will trust in Jehovah affect our life choices?</a></li>
+      <li><a href="#p10" data-target="p10">10 — What did Asher fail to do?</a></li>
+      <li><a href="#p11" data-target="p11">11 — Why maintain a balanced view of material things?</a></li>
+      <li><a href="#p12" data-target="p12">12 — How may Naphtali’s blessing have proved true?</a></li>
+      <li><a href="#p13" data-target="p13">13 — How can we make sure our speech pleases Jehovah?</a></li>
+      <li><a href="#p14" data-target="p14">14 — Explain how Joseph’s blessing proved true.</a></li>
+      <li><a href="#p15" data-target="p15">15 — How did Joseph react to injustice?</a></li>
+      <li><a href="#p16" data-target="p16">16 — How can we imitate Joseph when reacting to trials?</a></li>
+      <li><a href="#p17" data-target="p17">17 — How was Benjamin’s blessing fulfilled?</a></li>
+      <li><a href="#p18" data-target="p18">18 — How can we imitate Benjamin’s loyalty?</a></li>
+      <li><a href="#p19" data-target="p19">19 — How can we benefit from Jacob’s prophecy?</a></li>
+    </ul>
+  </aside>
+
+  <main class="main">
+    <div class="card" style="display:flex; align-items:center; gap:10px; justify-content:space-between;">
+      <div class="badge">Study Article 25 · Song 96 / 128 · Gen. 49:28</div>
+      <div class="muted">Tip: Click a paragraph on the left to view its details.</div>
+    </div>
+
+    <!-- P1–2 -->
+    <section id="p1" class="para active">
+      <div class="card">
+        <h2>Paragraphs 1–2</h2>
+        <div class="q">What part of Jacob’s deathbed prophecy will we discuss? • Describe Zebulun’s blessing and how it was fulfilled.</div>
+        <div class="answer">
+          We will consider Jacob’s words to his remaining eight sons—Zebulun, Issachar, Dan, Gad, Asher, Naphtali, Joseph, and Benjamin—and the practical lessons they teach.
+          Zebulun was foretold to reside by the seashore with access to trade; later, his descendants lived between the Sea of Galilee and the Mediterranean, giving them joyful opportunities for “going out” in commerce.
+        </div>
+
+        <div class="section-title">Scripture Quotes (NWT — primary)</div>
+
+        <details>
+          <summary>Genesis 49:28</summary>
+          <blockquote>“All of these are the 12 tribes of Israel, and this is what their father said to them when he gave each of them an appropriate blessing.”</blockquote>
+        </details>
+
+        <details>
+          <summary>Genesis 49:13</summary>
+          <blockquote>“Zebulun will reside by the seashore; he will be by the shore where the ships lie, and his remote border will be toward Sidon.”</blockquote>
+        </details>
+
+        <details>
+          <summary>Deuteronomy 33:18</summary>
+          <blockquote>“Rejoice, O Zebulun, in your going out, and you, Issachar, in your tents.”</blockquote>
+        </details>
+
+        <div class="section-title">How these verses support the answer</div>
+        <p>Gen. 49:28 frames the blessings as prophetic and individualized; Gen. 49:13 and Deut. 33:18 show Zebulun’s placement near trade routes and the resulting joy.</p>
+
+        <div class="section-title">Key lessons</div>
+        <div class="lessons">
+          <ul>
+            <li>Jehovah’s prophetic word is precise and practical.</li>
+            <li>Joy is possible wherever Jehovah places us.</li>
+          </ul>
+        </div>
+
+        <div class="card cta">
+          <p><strong>Call to action:</strong> Approach this study ready to apply each blessing personally; cultivate contentment where Jehovah has placed you.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- P3 -->
+    <section id="p3" class="para">
+      <div class="card">
+        <h2>Paragraph 3</h2>
+        <div class="q">What can help us to be content?</div>
+        <div class="answer">
+          By focusing on the blessings we have from Jehovah and avoiding comparisons, we cultivate gratitude and contentment.
+        </div>
+
+        <div class="section-title">Scripture Quotes (NWT — primary)</div>
+        <details>
+          <summary>Psalm 16:6</summary>
+          <blockquote>“The boundary lines have fallen in pleasant places for me. Yes, I have a fine inheritance.”</blockquote>
+        </details>
+        <details>
+          <summary>Psalm 24:5</summary>
+          <blockquote>“He will receive blessings from Jehovah and righteousness from his God of salvation.”</blockquote>
+        </details>
+        <details>
+          <summary>Galatians 6:4</summary>
+          <blockquote>“But let each one examine his own actions, and then he will have cause for rejoicing in regard to himself alone, and not in comparison with the other person.”</blockquote>
+        </details>
+
+        <div class="section-title">How these verses support the answer</div>
+        <p>They anchor contentment in Jehovah’s blessings and self-examination rather than comparison.</p>
+
+        <div class="section-title">Key lessons</div>
+        <ul>
+          <li>Gratitude protects joy.</li>
+          <li>Comparison undermines contentment.</li>
+        </ul>
+
+        <div class="card cta">
+          <p><strong>Call to action:</strong> List three current blessings and thank Jehovah for them today.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- P4 -->
+    <section id="p4" class="para">
+      <div class="card">
+        <h2>Paragraph 4</h2>
+        <div class="q">Describe Issachar’s blessing and how it was fulfilled.</div>
+        <div class="answer">
+          Issachar was compared to a strong-boned donkey—hardworking and sturdy. His descendants received fertile land and worked diligently for the nation, including in battle.
+        </div>
+
+        <div class="section-title">Scripture Quotes (NWT — primary)</div>
+        <details>
+          <summary>Genesis 49:14–15</summary>
+          <blockquote>“Issachar is a strong-boned donkey, lying down among the sheepfolds. He will see that his resting-place is good and that his land is pleasant; he will bend his shoulder to bear the burden and will submit to forced labor.”</blockquote>
+        </details>
+        <details>
+          <summary>Judges 5:15</summary>
+          <blockquote>“The princes of Issachar were with Deborah; and Issachar was true to Barak. Into the valley they rushed behind him.”</blockquote>
+        </details>
+
+        <div class="section-title">How these verses support the answer</div>
+        <p>They show Issachar’s diligence and readiness to serve the nation, fulfilling Jacob’s words.</p>
+
+        <div class="section-title">Key lessons</div>
+        <ul>
+          <li>Jehovah values steady, hardworking service.</li>
+          <li>Diligence benefits the whole congregation.</li>
+        </ul>
+
+        <div class="card cta">
+          <p><strong>Call to action:</strong> Choose one task this week to do thoroughly for the congregation’s benefit.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- P5 -->
+    <section id="p5" class="para">
+      <div class="card">
+        <h2>Paragraph 5</h2>
+        <div class="q">Why should we strive to be hard workers?</div>
+        <div class="answer">
+          Because Jehovah values diligent service—especially in caring for and protecting the congregation—and he richly blesses such work.
+        </div>
+
+        <div class="section-title">Scripture Quotes (NWT — primary)</div>
+        <details>
+          <summary>Ecclesiastes 2:24</summary>
+          <blockquote>“There is nothing better for a man than to eat and drink and find enjoyment in his hard work. This too, I have seen, is from the hand of the true God.”</blockquote>
+        </details>
+        <details>
+          <summary>1 Timothy 3:1</summary>
+          <blockquote>“This saying is trustworthy: If a man is reaching out for an office of overseer, he is desirous of a fine work.”</blockquote>
+        </details>
+        <details>
+          <summary>1 Timothy 5:17</summary>
+          <blockquote>“Let the elders who preside in a fine way be considered worthy of double honor, especially those who work hard in speaking and teaching.”</blockquote>
+        </details>
+        <details>
+          <summary>Jude 17–23 (selected)</summary>
+          <blockquote>“But you, beloved ones, call to mind the sayings that have been previously spoken by the apostles of our Lord Jesus Christ… Keep yourselves in God’s love… Continue showing mercy to some who have doubts; save them by snatching them out of the fire; but continue showing mercy to others, while holding back, because you fear God, even hating the garment that has been stained by the flesh.”</blockquote>
+        </details>
+
+        <div class="section-title">How these verses support the answer</div>
+        <p>They highlight that shepherding and spiritual labor are “fine work” that both pleases Jehovah and safeguards the flock.</p>
+
+        <div class="section-title">Key lessons</div>
+        <ul>
+          <li>Hard work in spiritual matters is honorable.</li>
+          <li>Mercy and vigilance protect the congregation.</li>
+        </ul>
+
+        <div class="card cta">
+          <p><strong>Call to action:</strong> Prepare one encouraging comment or visit to build up someone this week.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- P6 -->
+    <section id="p6" class="para">
+      <div class="card">
+        <h2>Paragraph 6</h2>
+        <div class="q">What assignment did the tribe of Dan receive?</div>
+        <div class="answer">
+          Dan was likened to a serpent striking larger foes and served as the rear guard as Israel traveled—an essential, though less visible, protection.
+        </div>
+        <div class="section-title">Scripture Quotes (NWT — primary)</div>
+        <details>
+          <summary>Genesis 49:17–18</summary>
+          <blockquote>“Let Dan be a serpent by the roadside, a horned snake beside the path that bites the heels of the horse so that its rider falls backward. I will wait for salvation from you, O Jehovah.”</blockquote>
+        </details>
+        <details>
+          <summary>Numbers 10:25</summary>
+          <blockquote>“Then the division of the camp of the sons of Dan, forming the rear guard for all the camps, departed, under their army chiefs.”</blockquote>
+        </details>
+
+        <div class="section-title">How these verses support the answer</div>
+        <p>They show Dan’s protective role, matching Jacob’s imagery.</p>
+
+        <div class="section-title">Key lessons</div>
+        <ul>
+          <li>Unseen assignments still matter deeply.</li>
+          <li>Jehovah values faithful protection of his people.</li>
+        </ul>
+
+        <div class="card cta">
+          <p><strong>Call to action:</strong> Support behind-the-scenes tasks without seeking recognition.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- P7 -->
+    <section id="p7" class="para">
+      <div class="card">
+        <h2>Paragraph 7</h2>
+        <div class="q">What is true of any theocratic assignment we care for?</div>
+        <div class="answer">
+          Jehovah notices and rewards faithful service offered from love, even when others do not see it.
+        </div>
+        <div class="section-title">Scripture Quotes (NWT — primary)</div>
+        <details>
+          <summary>Matthew 6:1–4</summary>
+          <blockquote>“Take care not to practice your righteousness in front of men to be noticed by them; otherwise, you will have no reward with your Father who is in the heavens. So when you make gifts of mercy, do not blow a trumpet ahead of you… so that your gifts of mercy may be in secret; then your Father who is looking on in secret will repay you.”</blockquote>
+        </details>
+
+        <div class="section-title">How these verses support the answer</div>
+        <p>Jesus assures that the Father sees hidden acts and repays them.</p>
+
+        <div class="section-title">Key lessons</div>
+        <ul>
+          <li>Serve for Jehovah’s praise, not man’s.</li>
+          <li>Humility safeguards our joy.</li>
+        </ul>
+
+        <div class="card cta">
+          <p><strong>Call to action:</strong> Perform one act of service this week that only Jehovah sees.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- P8 -->
+    <section id="p8" class="para">
+      <div class="card">
+        <h2>Paragraph 8</h2>
+        <div class="q">What made Gad vulnerable to attack in the Promised Land?</div>
+        <div class="answer">
+          Gad chose land east of the Jordan bordering enemies, exposing them to raids. Yet they trusted Jehovah, aided other tribes, and were blessed.
+        </div>
+
+        <div class="section-title">Scripture Quotes (NWT — primary)</div>
+        <details>
+          <summary>Genesis 49:19</summary>
+          <blockquote>“Gad will be attacked by raiders, but he will attack at their heels.”</blockquote>
+        </details>
+        <details>
+          <summary>Numbers 32:16–19 (selected)</summary>
+          <blockquote>“Then they approached him and said: ‘We will build stone pens here for our livestock and cities for our children… We will not return to our houses until each of the Israelites has received his inheritance… We will not receive an inheritance with them on the other side of the Jordan and beyond, because our inheritance has come to us on the east side of the Jordan.’”</blockquote>
+        </details>
+        <details>
+          <summary>Joshua 22:1–4 (selected)</summary>
+          <blockquote>“You have kept all that Moses the servant of Jehovah commanded you, and you have listened to my voice in all that I have commanded you… Now Jehovah your God has given your brothers rest… so now return to your tents… to the land of your possession.”</blockquote>
+        </details>
+
+        <div class="section-title">How these verses support the answer</div>
+        <p>They document Gad’s placement, willingness to serve others, and Jehovah’s approval.</p>
+
+        <div class="section-title">Key lessons</div>
+        <ul>
+          <li>Trust in Jehovah empowers sacrificial choices.</li>
+          <li>Jehovah blesses courageous, cooperative faith.</li>
+        </ul>
+
+        <div class="card cta">
+          <p><strong>Call to action:</strong> Pray about one challenging choice and act in faith.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- P9 -->
+    <section id="p9" class="para">
+      <div class="card">
+        <h2>Paragraph 9</h2>
+        <div class="q">How will trust in Jehovah affect our life choices?</div>
+        <div class="answer">
+          It moves us to make Kingdom-first decisions, confident that Jehovah, our Shepherd, will care for our needs.
+        </div>
+
+        <div class="section-title">Scripture Quotes (NWT — primary)</div>
+        <details>
+          <summary>Psalm 37:3</summary>
+          <blockquote>“Trust in Jehovah and do what is good; reside in the earth, and act with faithfulness.”</blockquote>
+        </details>
+        <details>
+          <summary>Psalm 23:1</summary>
+          <blockquote>“Jehovah is my Shepherd. I will lack nothing.”</blockquote>
+        </details>
+
+        <div class="section-title">How these verses support the answer</div>
+        <p>They assure Jehovah’s ongoing care for those who trust and act faithfully.</p>
+
+        <div class="section-title">Key lessons</div>
+        <ul>
+          <li>Confidence in Jehovah frees us to put spiritual interests first.</li>
+        </ul>
+
+        <div class="card cta">
+          <p><strong>Call to action:</strong> Identify one area to simplify so you can do more in service.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- P10 -->
+    <section id="p10" class="para">
+      <div class="card">
+        <h2>Paragraph 10</h2>
+        <div class="q">What did Asher fail to do?</div>
+        <div class="answer">
+          Despite prosperity, Asher failed to drive out the Canaanites, and their comfort dulled their zeal—leading them to miss privileges like Barak’s victory.
+        </div>
+
+        <div class="section-title">Scripture Quotes (NWT — primary)</div>
+        <details>
+          <summary>Genesis 49:20</summary>
+          <blockquote>“Asher’s bread will be abundant, and he will provide food fit for a king.”</blockquote>
+        </details>
+        <details>
+          <summary>Deuteronomy 33:24</summary>
+          <blockquote>“About Asher he said: ‘Asher is the most blessed of sons. Let him be favored by his brothers, and let him dip his foot in oil.’”</blockquote>
+        </details>
+        <details>
+          <summary>Judges 1:31–32 (selected)</summary>
+          <blockquote>“Asher did not drive out the inhabitants of Acco or the inhabitants of Sidon… so the Asherites continued to dwell among the Canaanites, the inhabitants of the land.”</blockquote>
+        </details>
+        <details>
+          <summary>Judges 5:17b</summary>
+          <blockquote>“Asher sat idle at the seashore, and he remained by his landing places.”</blockquote>
+        </details>
+
+        <div class="section-title">How these verses support the answer</div>
+        <p>They show how prosperity, without zeal, can lead to compromise and missed blessings.</p>
+
+        <div class="section-title">Key lessons</div>
+        <ul>
+          <li>Material comfort can quietly erode spiritual zeal.</li>
+          <li>Obedience brings opportunities; complacency forfeits them.</li>
+        </ul>
+
+        <div class="card cta">
+          <p><strong>Call to action:</strong> Evaluate one comfort that may be hindering your service and adjust.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- P11 -->
+    <section id="p11" class="para">
+      <div class="card">
+        <h2>Paragraph 11</h2>
+        <div class="q">Why maintain a balanced view of material things?</div>
+        <div class="answer">
+          Because wealth gives an illusion of security; real safety, peace, and permanence come from Jehovah.
+        </div>
+
+        <div class="section-title">Scripture Quotes (NWT — primary)</div>
+        <details>
+          <summary>Proverbs 18:11</summary>
+          <blockquote>“The wealth of the rich is his fortified city; it is like a protective wall in his imagination.”</blockquote>
+        </details>
+        <details>
+          <summary>Ecclesiastes 7:12</summary>
+          <blockquote>“Wisdom is a protection just as money is a protection, but the advantage of knowledge is this: Wisdom preserves the life of its owner.”</blockquote>
+        </details>
+        <details>
+          <summary>Hebrews 13:5</summary>
+          <blockquote>“Let your way of life be free of the love of money, while you are content with the present things. For he has said: ‘I will never leave you, and I will never abandon you.’”</blockquote>
+        </details>
+        <details>
+          <summary>Psalm 4:8</summary>
+          <blockquote>“In peace I will both lie down and sleep, for you alone, O Jehovah, make me dwell in safety.”</blockquote>
+        </details>
+
+        <div class="section-title">How these verses support the answer</div>
+        <p>They contrast imagined financial security with real, Jehovah-given peace and protection.</p>
+
+        <div class="section-title">Key lessons</div>
+        <ul>
+          <li>Keep money as a tool, not a master.</li>
+          <li>Seek Jehovah’s wisdom for lasting security.</li>
+        </ul>
+
+        <div class="card cta">
+          <p><strong>Call to action:</strong> Set a modest goal to simplify or give, aligning your budget with Kingdom priorities.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- P12 -->
+    <section id="p12" class="para">
+      <div class="card">
+        <h2>Paragraph 12</h2>
+        <div class="q">How may Naphtali’s blessing have proved true?</div>
+        <div class="answer">
+          Jacob’s words about “words of elegance” align with Jesus’ gracious, powerful teaching based in Naphtali’s territory.
+        </div>
+
+        <div class="section-title">Scripture Quotes (NWT — primary)</div>
+        <details>
+          <summary>Genesis 49:21</summary>
+          <blockquote>“Naphtali is a slender doe. He is speaking words of elegance.”</blockquote>
+        </details>
+        <details>
+          <summary>Matthew 4:13</summary>
+          <blockquote>“Further, after leaving Nazareth, he came and took up residence in Capernaum by the sea in the districts of Zebulun and Naphtali.”</blockquote>
+        </details>
+        <details>
+          <summary>Matthew 9:1</summary>
+          <blockquote>“So boarding the boat, he traveled across and went into his own city.”</blockquote>
+        </details>
+        <details>
+          <summary>John 7:46</summary>
+          <blockquote>“The officers answered: ‘Never has another man spoken like this.’”</blockquote>
+        </details>
+        <details>
+          <summary>Isaiah 9:1–2 (selected)</summary>
+          <blockquote>“In the former time he treated the land of Zebulun and the land of Naphtali with contempt, but in the later time he will cause it to be honored… The people who were walking in the darkness have seen a great light.”</blockquote>
+        </details>
+        <details>
+          <summary>John 1:9</summary>
+          <blockquote>“The true light that gives light to every sort of man was about to come into the world.”</blockquote>
+        </details>
+
+        <div class="section-title">How these verses support the answer</div>
+        <p>They connect Naphtali’s region with Jesus’ illuminating ministry and remarkable speech.</p>
+
+        <div class="section-title">Key lessons</div>
+        <ul>
+          <li>Use gracious words that enlighten and attract.</li>
+        </ul>
+
+        <div class="card cta">
+          <p><strong>Call to action:</strong> Practice a warm, concise witness introduction this week.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- P13 -->
+    <section id="p13" class="para">
+      <div class="card">
+        <h2>Paragraph 13</h2>
+        <div class="q">How can we make sure our speech pleases Jehovah?</div>
+        <div class="answer">
+          Speak truthfully and build others up; be quick to commend and slow to criticize; become skilled at starting upbuilding conversations.
+        </div>
+
+        <div class="section-title">Scripture Quotes (NWT — primary)</div>
+        <details>
+          <summary>Psalm 15:1–2</summary>
+          <blockquote>“O Jehovah, who may be a guest in your tent? Who may reside on your holy mountain? He who is walking faultlessly, practicing what is right, and speaking the truth in his heart.”</blockquote>
+        </details>
+        <details>
+          <summary>Ephesians 4:29</summary>
+          <blockquote>“Let a rotten word not come out of your mouth, but only what is good for building up as the need may be, so that it may impart what is beneficial to the hearers.”</blockquote>
+        </details>
+
+        <div class="section-title">How these verses support the answer</div>
+        <p>They define truthfulness and upbuilding speech as requirements for Jehovah’s favor.</p>
+
+        <div class="section-title">Key lessons</div>
+        <ul>
+          <li>Words are tools—use them to build.</li>
+        </ul>
+
+        <div class="card cta">
+          <p><strong>Call to action:</strong> Give sincere commendation to two people this week.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- P14 -->
+    <section id="p14" class="para">
+      <div class="card">
+        <h2>Paragraph 14</h2>
+        <div class="q">Explain how Joseph’s blessing proved true.</div>
+        <div class="answer">
+          Joseph was “singled out” and granted firstborn rights through Ephraim and Manasseh, who each received a tribal allotment.
+        </div>
+
+        <div class="section-title">Scripture Quotes (NWT — primary)</div>
+        <details>
+          <summary>Genesis 49:22, 26 (selected)</summary>
+          <blockquote>“Joseph is the offshoot of a fruitful tree, a fruitful tree by a spring, whose branches extend over the wall… The blessings of your father will be superior to the blessings of the eternal mountains… They will continue upon the head of Joseph, upon the crown of the one singled out from his brothers.”</blockquote>
+        </details>
+        <details>
+          <summary>Genesis 48:5–6 (selected)</summary>
+          <blockquote>“Now your two sons who were born to you in the land of Egypt… are mine. Ephraim and Manasseh will become mine like Reuben and Simeon.”</blockquote>
+        </details>
+        <details>
+          <summary>1 Chronicles 5:1–2 (selected)</summary>
+          <blockquote>“The sons of Reuben the firstborn of Israel—he was the firstborn; but because he defiled the bed of his father, his right as firstborn was given to the sons of Joseph the son of Israel.”</blockquote>
+        </details>
+        <details>
+          <summary>Joshua 14:4</summary>
+          <blockquote>“For the sons of Joseph were two tribes, Manasseh and Ephraim; and they gave no portion to the Levites in the land, except cities to dwell in.”</blockquote>
+        </details>
+
+        <div class="section-title">How these verses support the answer</div>
+        <p>They document the transfer of firstborn rights to Joseph through his sons’ separate tribal inheritances.</p>
+
+        <div class="section-title">Key lessons</div>
+        <ul>
+          <li>Jehovah rewards faithfulness beyond human conventions.</li>
+        </ul>
+
+        <div class="card cta">
+          <p><strong>Call to action:</strong> Focus on faithfulness; leave status to Jehovah.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- P15 -->
+    <section id="p15" class="para">
+      <div class="card">
+        <h2>Paragraph 15</h2>
+        <div class="q">How did Joseph react to injustice?</div>
+        <div class="answer">
+          He relied on Jehovah, kept his integrity, forgave his brothers, and did them good, allowing trials to refine him rather than embitter him.
+        </div>
+
+        <div class="section-title">Scripture Quotes (NWT — primary)</div>
+        <details>
+          <summary>Genesis 49:23–24 (selected)</summary>
+          <blockquote>“The archers kept harassing him and shot at him and kept harboring animosity against him. But his bow remained in place, and his hands stayed strong and agile by the hands of the powerful One of Jacob…”</blockquote>
+        </details>
+        <details>
+          <summary>Genesis 47:11–12</summary>
+          <blockquote>“So Joseph settled his father and his brothers and gave them property in the land of Egypt… And Joseph kept providing food for his father and his brothers and for all his father’s household.”</blockquote>
+        </details>
+        <details>
+          <summary>Psalm 105:17–19 (selected)</summary>
+          <blockquote>“He sent ahead of them a man who was sold to be a slave—Joseph. With fetters they bound his feet… Until the time that his word proved true, the saying of Jehovah is what refined him.”</blockquote>
+        </details>
+
+        <div class="section-title">How these verses support the answer</div>
+        <p>They show Joseph’s endurance, reliance on Jehovah, and active kindness toward those who wronged him.</p>
+
+        <div class="section-title">Key lessons</div>
+        <ul>
+          <li>Trials can refine us for greater service.</li>
+          <li>Forgiveness keeps us close to Jehovah.</li>
+        </ul>
+
+        <div class="card cta">
+          <p><strong>Call to action:</strong> Pray for help to forgive someone who hurt you, and look for a good deed to do for them if appropriate.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- P16 -->
+    <section id="p16" class="para">
+      <div class="card">
+        <h2>Paragraph 16</h2>
+        <div class="q">How can we imitate Joseph when reacting to trials?</div>
+        <div class="answer">
+          Accept discipline as training, endure faithfully, and cultivate peaceable fruit like mercy and forgiveness.
+        </div>
+
+        <div class="section-title">Scripture Quotes (NWT — primary)</div>
+        <details>
+          <summary>Hebrews 12:7</summary>
+          <blockquote>“You are enduring for the sake of discipline. God is dealing with you as with sons. For what son is a father not disciplining?”</blockquote>
+        </details>
+        <details>
+          <summary>Hebrews 12:11</summary>
+          <blockquote>“True, no discipline seems for the present to be joyous, but it is painful; yet afterward it yields the peaceable fruit of righteousness to those who have been trained by it.”</blockquote>
+        </details>
+
+        <div class="section-title">How these verses support the answer</div>
+        <p>They frame hardships as fatherly training that yields growth.</p>
+
+        <div class="section-title">Key lessons</div>
+        <ul>
+          <li>Endure with a learner’s heart.</li>
+        </ul>
+
+        <div class="card cta">
+          <p><strong>Call to action:</strong> Journal one lesson your current trial is teaching you.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- P17 -->
+    <section id="p17" class="para">
+      <div class="card">
+        <h2>Paragraph 17</h2>
+        <div class="q">How was Benjamin’s blessing fulfilled?</div>
+        <div class="answer">
+          Benjamin was likened to a wolf—fierce and effective in battle. His tribe produced Saul, and later Esther and Mordecai, who protected Jehovah’s people.
+        </div>
+
+        <div class="section-title">Scripture Quotes (NWT — primary)</div>
+        <details>
+          <summary>Genesis 49:27</summary>
+          <blockquote>“Benjamin will keep on tearing like a wolf. In the morning he will eat the prey, and in the evening he will divide spoil.”</blockquote>
+        </details>
+        <details>
+          <summary>1 Samuel 9:15–17 (selected)</summary>
+          <blockquote>“Jehovah had revealed in Samuel’s ear a day earlier… ‘You must anoint him as leader over my people Israel.’”</blockquote>
+        </details>
+        <details>
+          <summary>Esther 2:5–7; 8:3; 10:3 (selected)</summary>
+          <blockquote>“There was a certain Jew in Shuʹshan the citadel, and his name was Mordeʹcai son of Jaiʹr… [Esther] was taken to the house of the king… Esther again spoke before the king, falling at his feet and begging him to avert the evil of Haʹman… Mordeʹcai the Jew was second only to King Ahasueʹrus…”</blockquote>
+        </details>
+
+        <div class="section-title">How these verses support the answer</div>
+        <p>They illustrate Benjamin’s fighting capacity and later courageous leadership that preserved Jehovah’s people.</p>
+
+        <div class="section-title">Key lessons</div>
+        <ul>
+          <li>Jehovah equips loyal ones to defend his people.</li>
+        </ul>
+
+        <div class="card cta">
+          <p><strong>Call to action:</strong> Support and pray for those taking the lead in protecting the congregation.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- P18 -->
+    <section id="p18" class="para">
+      <div class="card">
+        <h2>Paragraph 18</h2>
+        <div class="q">How can we imitate Benjamin’s loyalty to Jehovah’s arrangements?</div>
+        <div class="answer">
+          Loyally support Jehovah’s appointed leadership even when arrangements change, maintaining unity.
+        </div>
+
+        <div class="section-title">Scripture Quotes (NWT — primary)</div>
+        <details>
+          <summary>2 Samuel 3:17–19 (selected)</summary>
+          <blockquote>“Abner said to the elders of Israel… ‘Now do it, for Jehovah promised to David…’ Abner also spoke to Benjamin, and Abner went to tell David in Hebron all that seemed good to Israel and to the whole house of Benjamin.”</blockquote>
+        </details>
+        <details>
+          <summary>1 Kings 11:31–32; 12:19, 21 (selected)</summary>
+          <blockquote>“Here I am ripping the kingdom out of Solomon’s hand, and I will give you ten tribes… Israel has been in revolt against the house of David down to this day… Rehoboam assembled… to fight with the house of Israel, to restore the kingdom to Rehoboam the son of Solomon.”</blockquote>
+        </details>
+        <details>
+          <summary>1 Thessalonians 5:12</summary>
+          <blockquote>“Now we urge you, brothers, to show respect for those who are working hard among you and who are presiding over you in the Lord and admonishing you.”</blockquote>
+        </details>
+
+        <div class="section-title">How these verses support the answer</div>
+        <p>They show Benjamin’s alignment with Jehovah’s chosen king and exhort respect for those taking the lead.</p>
+
+        <div class="section-title">Key lessons</div>
+        <ul>
+          <li>Loyalty to Jehovah’s arrangements preserves unity and blessing.</li>
+        </ul>
+
+        <div class="card cta">
+          <p><strong>Call to action:</strong> Pray for unity and express appreciation to local elders this week.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- P19 -->
+    <section id="p19" class="para">
+      <div class="card">
+        <h2>Paragraph 19</h2>
+        <div class="q">How can we benefit from Jacob’s deathbed prophecy?</div>
+        <div class="answer">
+          Reviewing its fulfillment strengthens faith in Jehovah’s reliable word and shows how to please him today.
+        </div>
+
+        <div class="section-title">Scripture Quotes (NWT — primary)</div>
+        <details>
+          <summary>Genesis 49 (theme references)</summary>
+          <blockquote>Jacob’s prophetic blessings on his sons (see Gen. 49 in full) are accurate and instructive, revealing Jehovah’s foreknowledge and guidance.</blockquote>
+        </details>
+
+        <div class="section-title">How these verses support the answer</div>
+        <p>Fulfilled prophecy confirms Jehovah’s word and provides practical guidance for conduct and faith.</p>
+
+        <div class="section-title">Key lessons</div>
+        <ul>
+          <li>Prophecy builds trust in Jehovah.</li>
+          <li>Scripture is for training, correction, and hope.</li>
+        </ul>
+
+        <div class="card cta">
+          <p><strong>Call to action:</strong> Choose one lesson from this study and apply it this week.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="footer">© Study aid generated for personal study use. Scripture quotations (NWT) included for educational purposes.</div>
+  </main>
+</div>
+
+<script>
+  const nav = document.querySelectorAll('.nav a');
+  const paras = document.querySelectorAll('.para');
+  nav.forEach(link => {
+    link.addEventListener('click', (e) => {
+      e.preventDefault();
+      const id = link.dataset.target;
+      // toggle active nav
+      nav.forEach(n => n.classList.remove('active'));
+      link.classList.add('active');
+      // show target para
+      paras.forEach(p => p.classList.remove('active'));
+      document.getElementById(id).classList.add('active');
+      // scroll to top
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  });
+</script>
+</body>
+</html>
